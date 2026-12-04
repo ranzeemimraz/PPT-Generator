@@ -52,3 +52,4 @@ Note: the dashboard's drag-and-drop upload does not run the `functions/` folder,
 ## Test on your computer
 Create a file `.dev.vars` in this folder with `GEMINI_API_KEY=your-key`, then run
 `npx wrangler pages dev public` and open the address it prints. Never commit `.dev.vars`.
+-
